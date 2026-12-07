@@ -1,0 +1,77 @@
+1.What is web Development?
+building
+deploying
+Maintaining
+the website which run on browser
+2. Difference between frontend and backend
+Frontend - user facing side of website run on browser
+Backend - Server Side that handles data and business logic
+3.how does a website work?
+by sending the req from browser to server over a internet
+which sends back code and media file that a browser change into page which we req
+4.What happens when you enter a URL in a browser?
+if i type url my browser looks upto website IP address open connection to server and req pages
+5.- What are HTML, CSS and JavaScript? & What is the purpose of each technology?
+HTML - Structure and content of a website
+CSS - Styling and designing 
+Js - Adds interactivity and dynamic behavior to the website(Working)
+
+6.How do HTML, CSS and JavaScript work together?
+HTML create a website and CSS used in styling and designing purpose and js adds interactivity which makes complete website
+
+7.Basic HTML document structure
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title> 
+<body> 
+8.HTML tags, elements and attributes.
+Tags - Keywords to define elements
+Elements - Complete structure containing opening tag, content and closing tag
+Attributes - additional information about HTML elements
+9.Common HTML tags: `h1` to `h6`, `p`, `a`, `img`, `ul`, `ol`, `li`, `br` and `hr`
+h1 to h6 - define headings 
+p - paragraphs
+a - creates links
+img - displays image  
+ul & ol - create lists
+li - defines list items
+br adds a line break 
+hr creates a horizontal line
+
+Questions to Answer :
+
+1.What is the difference between HTML and CSS?
+
+HTML - the structure and content of a website
+CSS - style and design the website by adding colors, fonts, layout & overall look
+
+2.What is the purpose of <!DOCTYPE html>?
+
+the purpose of <!DOCTYPE html> is declares the HTML doc and tells the browser to render the webpage
+
+3.What is the difference between an HTML tag, element and attribute?
+
+Tags - Keywords to define elements
+Elements - Complete structure containing opening tag, content and closing tag
+Attributes - additional information about HTML elements
+
+4.What is the difference between block-level and inline elements?
+
+Block-level elements - start on a new line and take up the full available width
+inline elements - do not start on a new line and take up only the required width
+
+5.What is semantic HTML, and why is it important?
+
+Semantic HTML uses tags like `header`, `nav`, `main` and `footer` to describe the content of a webpage
+
+6.What happens when you click a link on a webpage?
+
+if i type url my browser looks upto website IP address open connection to server and req pages
+
+7.What is the purpose of the <head> and <body> sections?
+
+<head> - webpage info,title and links to CSS
+<body> - content which is displayed on the browser
+
+
